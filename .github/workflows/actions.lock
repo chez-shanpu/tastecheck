@@ -5,41 +5,41 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/create-github-app-token@v3.3.0'
-        - 'actions/setup-go@v7.0.0'
-        - 'aquaproj/aqua-installer@v4.1.1'
+        - 'actions/create-github-app-token@v3.4.0'
+        - 'actions/setup-go@v7.1.0'
+        - 'aquaproj/aqua-installer@v4.1.2'
     '.github/workflows/renovate.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/create-github-app-token@v3.3.0'
-        - 'aquaproj/aqua-installer@v4.1.1'
-        - 'renovatebot/github-action@v46.3.12'
+        - 'actions/create-github-app-token@v3.4.0'
+        - 'aquaproj/aqua-installer@v4.1.2'
+        - 'renovatebot/github-action@v46.3.15'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'actions/setup-go@v7.0.0'
-        - 'aquaproj/aqua-installer@v4.1.1'
+        - 'actions/setup-go@v7.1.0'
+        - 'aquaproj/aqua-installer@v4.1.2'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/create-github-app-token@v3.3.0':
-        ref: 'v3.3.0'
-        commit: 'sha1-64ab729a6294000f5aa4a4bc0b73d1f32bc45510'
+    'actions/create-github-app-token@v3.4.0':
+        ref: 'v3.4.0'
+        commit: 'sha1-f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
         owner_id: 44036562
         repo_id: 642580244
-    'actions/setup-go@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-b7ad1dad31e06c5925ef5d2fc7ad053ef454303e'
+    'actions/setup-go@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'aquaproj/aqua-installer@v4.1.1':
-        ref: 'v4.1.1'
-        commit: 'sha1-611554c6f0137ba41c8dd15aca8bee82504ea461'
+    'aquaproj/aqua-installer@v4.1.2':
+        ref: 'v4.1.2'
+        commit: 'sha1-b8be739961814ee66b9e0d505f4d5de0d2eff047'
         owner_id: 95116411
         repo_id: 400140776
-    'renovatebot/github-action@v46.3.12':
-        ref: 'v46.3.12'
-        commit: 'sha1-1c0cf989c02653fba0efe7ca5772338860ca71dc'
+    'renovatebot/github-action@v46.3.15':
+        ref: 'v46.3.15'
+        commit: 'sha1-ebcbb513d07ead4d9c0c2139064301db05e84a3e'
         owner_id: 38656520
         repo_id: 252754603
