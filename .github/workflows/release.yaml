@@ -45,12 +45,12 @@ jobs:
           fi
 
       - name: Set up Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
 
       - name: Install aqua
-        uses: aquaproj/aqua-installer@v4.1.1
+        uses: aquaproj/aqua-installer@v4.1.2
         with:
           aqua_version: v2.66.1
 
@@ -72,7 +72,7 @@ jobs:
       # can create release tags.
       - name: Create GitHub App token
         id: app-token
-        uses: actions/create-github-app-token@v3.3.0
+        uses: actions/create-github-app-token@v3.4.0
         with:
           client-id: ${{ vars.APP_CLIENT_ID }}
           private-key: ${{ secrets.APP_PRIVATE_KEY }}
@@ -85,12 +85,12 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
 
       - name: Set up Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
 
       - name: Install aqua
-        uses: aquaproj/aqua-installer@v4.1.1
+        uses: aquaproj/aqua-installer@v4.1.2
         with:
           aqua_version: v2.66.1
 

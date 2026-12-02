@@ -19,12 +19,12 @@ jobs:
           persist-credentials: false
 
       - name: Set up Go
-        uses: actions/setup-go@v7.0.0
+        uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
 
       - name: Install aqua
-        uses: aquaproj/aqua-installer@v4.1.1
+        uses: aquaproj/aqua-installer@v4.1.2
         with:
           aqua_version: v2.66.1
 
