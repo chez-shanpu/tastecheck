@@ -1,7 +1,7 @@
 github.com/BurntSushi/toml v1.6.0 h1:dRaEfpa2VI55EwlIW72hMRHdWouJeRF7TPYhI+AUQjk=
 github.com/BurntSushi/toml v1.6.0/go.mod h1:ukJfTF/6rtPPRCnwkur4qwRxa8vTRFBF0uk2lLoLwho=
-github.com/chez-shanpu/typesafeai-go v0.3.0 h1:yJuB0NWyevSnqjDzrrD3sXaK2HzTfori+8ul9raipGs=
-github.com/chez-shanpu/typesafeai-go v0.3.0/go.mod h1:Uczdxrma/6avVbDADzZPaDdvnvy20ZvF1iDGeSuI+Fw=
+github.com/chez-shanpu/typesafeai-go v0.3.1 h1:8Z+49SdkCycBw3wjhWXpLwU+efUkKmJAmLiz2eIZ3AQ=
+github.com/chez-shanpu/typesafeai-go v0.3.1/go.mod h1:Uczdxrma/6avVbDADzZPaDdvnvy20ZvF1iDGeSuI+Fw=
 github.com/cpuguy83/go-md2man/v2 v2.0.6/go.mod h1:oOW0eioCTA6cOiMLiUPZOpcVxMig6NIQQ7OS05n1F4g=
 github.com/go-quicktest/qt v1.102.0 h1:HSQxCeh5YZH3EL3W39ixjtyaEhcWSXQHtHnMBzSs474=
 github.com/go-quicktest/qt v1.102.0/go.mod h1:p4lGIVX+8Wa6ZPNDvqcxq36XpUDLh42FLetFU7odllI=
