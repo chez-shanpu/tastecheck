@@ -50,7 +50,7 @@ jobs:
           go-version-file: go.mod
 
       - name: Install aqua
-        uses: aquaproj/aqua-installer@v4.1.2
+        uses: aquaproj/aqua-installer@v4.2.0
         with:
           aqua_version: v2.66.1
 
@@ -90,7 +90,7 @@ jobs:
           go-version-file: go.mod
 
       - name: Install aqua
-        uses: aquaproj/aqua-installer@v4.1.2
+        uses: aquaproj/aqua-installer@v4.2.0
         with:
           aqua_version: v2.66.1
 
